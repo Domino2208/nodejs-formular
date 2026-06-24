@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+}
+
+.container {
+    width: 400px;
+    margin: 80px auto;
+    background: #1c1c1c;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+input,
+textarea,
+button {
+    width: 100%;
+    margin-top: 8px;
+    margin-bottom: 15px;
+    padding: 10px;
+}
+
+button {
+    background: white;
+    color: black;
+    border: none;
+    cursor: pointer;
+}
+
+.admin-container {
+    width: 90%;
+    margin: 50px auto;
+    background: #1c1c1c;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+}
+
+th,
+td {
+    border: 1px solid #444;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background: #333;
+}
+
+td {
+    background: #222;
+}
+
+a {
+    color: white;
+}
+
+button {
+    background: white;
+    color: black;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+}

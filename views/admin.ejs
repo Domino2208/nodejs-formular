@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard</title>
+
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <div class="admin-container">
+        <h1>Admin Dashboard</h1>
+
+        <a href="/">Zurück zum Formular</a>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>E-Mail</th>
+                    <th>Nachricht</th>
+                    <th>Datum</th>
+                    <th>Aktion</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <% anmeldungen.forEach(anmeldung => { %>
+                    <tr>
+                        <td><%= anmeldung.id %></td>
+                        <td><%= anmeldung.name %></td>
+                        <td><%= anmeldung.email %></td>
+                        <td><%= anmeldung.nachricht %></td>
+                        <td><%= anmeldung.angemeldet_am %></td>
+                        <td>
+                            <form method="POST" action="/admin/delete/<%= anmeldung.id %>">
+                                <button type="submit">Löschen</button>
+                            </form>
+                        </td>
+                    </tr>
+                <% }) %>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+
+    <title>Node Formular</title>
+
+    <!-- Referenz zur CSS-Datei im public-Ordner -->
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Kontaktformular Node.js</h1>
+
+        <!-- action="/senden" ruft die Express-Route /senden auf -->
+        <form method="POST" action="/senden">
+
+            <label>Name</label>
+            <input type="text" name="name" required>
+
+            <label>E-Mail</label>
+            <input type="email" name="email" required>
+
+            <label>Nachricht</label>
+            <textarea name="nachricht" required></textarea>
+
+            <button type="submit">Absenden</button>
+        </form>
+    </div>
+
+</body>
+</html>

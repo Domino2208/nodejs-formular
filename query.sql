@@ -1,0 +1,12 @@
+CREATE DATABASE IF NOT EXISTS nodejs_test;
+
+USE nodejs_test;
+
+CREATE TABLE IF NOT EXISTS anmeldungen (
+    id INT AUTO_INCREMENT,
+    name VARCHAR(255) NOT NULL,
+    email VARCHAR(255) NOT NULL,
+    nachricht TEXT NOT NULL,
+    angemeldet_am TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (id)
+);
